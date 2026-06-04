@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NDURU HOSPITAL HMS</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+.header {
+    background: #0b3d91;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background: #111827;
+    height: 100vh;
+    color: white;
+    padding-top: 20px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 15px;
+    background: none;
+    border: none;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+}
+
+.sidebar button:hover {
+    background: #2563eb;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+.hidden {
+    display: none;
+}
+
+h2 {
+    color: #0b3d91;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    🏥 NDURU HOSPITAL MANAGEMENT SYSTEM (HMS)
+</div>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <button onclick="show('dashboard')">Dashboard</button>
+    <button onclick="show('emr')">EMR / Patient Records</button>
+    <button onclick="show('patients')">Patient Management</button>
+    <button onclick="show('appointments')">Appointments</button>
+    <button onclick="show('billing')">Billing System</button>
+    <button onclick="show('pharmacy')">Pharmacy</button>
+    <button onclick="show('lab')">Laboratory</button>
+    <button onclick="show('radiology')">Radiology</button>
+    <button onclick="show('ward')">Ward / IPD</button>
+    <button onclick="show('staff')">Staff Management</button>
+    <button onclick="show('inventory')">Inventory</button>
+    <button onclick="show('insurance')">Insurance</button>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="card">
+    <h2>Dashboard</h2>
+    <p>Total Patients: 120</p>
+    <p>Active Doctors: 25</p>
+    <p>Revenue Today: KES 45,000</p>
+</div>
+
+<!-- EMR -->
+<div id="emr" class="card hidden">
+    <h2>EMR / Patient Records</h2>
+    <p>Full patient history, diagnosis, prescriptions, lab results.</p>
+</div>
+
+<!-- PATIENTS -->
+<div id="patients" class="card hidden">
+    <h2>Patient Management</h2>
+    <p>Registration, OPD, IPD, Emergency Admissions.</p>
+</div>
+
+<!-- APPOINTMENTS -->
+<div id="appointments" class="card hidden">
+    <h2>Appointments</h2>
+    <p>Booking system, schedules, reminders.</p>
+</div>
+
+<!-- BILLING -->
+<div id="billing" class="card hidden">
+    <h2>Billing & Revenue</h2>
+    <p>Consultation, lab, pharmacy, insurance billing.</p>
+</div>
+
+<!-- PHARMACY -->
+<div id="pharmacy" class="card hidden">
+    <h2>Pharmacy System</h2>
+    <p>Drug stock, prescriptions, expiry tracking.</p>
+</div>
+
+<!-- LAB -->
+<div id="lab" class="card hidden">
+    <h2>Laboratory System</h2>
+    <p>Test ordering, results, sample tracking.</p>
+</div>
+
+<!-- RADIOLOGY -->
+<div id="radiology" class="card hidden">
+    <h2>Radiology / Imaging</h2>
+    <p>X-ray, MRI, CT scan reports and storage.</p>
+</div>
+
+<!-- WARD -->
+<div id="ward" class="card hidden">
+    <h2>Ward / IPD Management</h2>
+    <p>Bed allocation, nurses, ICU tracking.</p>
+</div>
+
+<!-- STAFF -->
+<div id="staff" class="card hidden">
+    <h2>Medical Staff</h2>
+    <p>Doctors, nurses, schedules, payroll.</p>
+</div>
+
+<!-- INVENTORY -->
+<div id="inventory" class="card hidden">
+    <h2>Inventory System</h2>
+    <p>Medical supplies, stock control, purchases.</p>
+</div>
+
+<!-- INSURANCE -->
+<div id="insurance" class="card hidden">
+    <h2>Insurance & Claims</h2>
+    <p>NHIF / SHA claims, approvals, payments.</p>
+</div>
+
+</div>
+</div>
+
+<script>
+function show(id) {
+    let sections = document.querySelectorAll(".card");
+    sections.forEach(s => s.classList.add("hidden"));
+    document.getElementById(id).classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
